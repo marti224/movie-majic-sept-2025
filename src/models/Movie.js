@@ -1,85 +1,46 @@
 const movies = [
   {
     id: 1,
-    title: 'Inception',
-    director: 'Christopher Nolan',
-    year: 2010,
-    genre: 'Sci-Fi',
-    rating: 8.8
+    title: 'The Dark Knight',
+    genre: 'Action',
+    description: 'Batman battles the Joker, a criminal mastermind who seeks to unleash chaos on Gotham City.',
+    imageUrl: 'https://m.media-amazon.com/images/I/51K8ouYrHeL._AC_.jpg'
   },
   {
     id: 2,
-    title: 'Interstellar',
-    director: 'Christopher Nolan',
-    year: 2014,
-    genre: 'Sci-Fi',
-    rating: 8.6
+    title: 'Fight Club',
+    genre: 'Drama',
+    description: 'An insomniac office worker forms an underground fight club with a soap salesman.',
+    imageUrl: 'https://m.media-amazon.com/images/I/51v5ZpFyaFL._AC_.jpg'
   },
   {
     id: 3,
     title: 'The Matrix',
-    director: 'Lana Wachowski, Lilly Wachowski',
-    year: 1999,
     genre: 'Action',
-    rating: 8.7
+    description: 'A hacker discovers the shocking truth about reality.',
+    imageUrl: 'https://m.media-amazon.com/images/I/51EG732BV3L.jpg'
   },
   {
     id: 4,
     title: 'The Godfather',
-    director: 'Francis Ford Coppola',
-    year: 1972,
     genre: 'Crime',
-    rating: 9.2
+    description: 'The aging patriarch of an organized crime dynasty transfers control to his reluctant son.',
+    imageUrl: 'https://m.media-amazon.com/images/I/51rOnIjLqzL._AC_.jpg'
   },
   {
     id: 5,
     title: 'Pulp Fiction',
-    director: 'Quentin Tarantino',
-    year: 1994,
     genre: 'Crime',
-    rating: 8.9
+    description: 'The lives of two mob hitmen, a boxer, and others intertwine in tales of violence and redemption.',
+    imageUrl: 'https://m.media-amazon.com/images/I/71c05lTE03L._AC_SL1188_.jpg'
   },
   {
     id: 6,
-    title: 'The Dark Knight',
-    director: 'Christopher Nolan',
-    year: 2008,
-    genre: 'Action',
-    rating: 9.0
-  },
-  {
-    id: 7,
-    title: 'Fight Club',
-    director: 'David Fincher',
-    year: 1999,
-    genre: 'Drama',
-    rating: 8.8
-  },
-  {
-    id: 8,
-    title: 'Forrest Gump',
-    director: 'Robert Zemeckis',
-    year: 1994,
-    genre: 'Drama',
-    rating: 8.8
-  },
-  {
-    id: 9,
     title: 'The Lord of the Rings: The Fellowship of the Ring',
-    director: 'Peter Jackson',
-    year: 2001,
     genre: 'Fantasy',
-    rating: 8.8
-  },
-  {
-    id: 10,
-    title: 'The Shawshank Redemption',
-    director: 'Frank Darabont',
-    year: 1994,
-    genre: 'Drama',
-    rating: 9.3
-  }
-];
+    description: 'A hobbit embarks on a quest to destroy a powerful ring and save Middle-earth.',
+    imageUrl: 'https://m.media-amazon.com/images/I/51Qvs9i5a%2BL._AC_.jpg'
+  }];
 
 export default class Movie {
   static find() {
