@@ -10,3 +10,5 @@ SoftUni JS Bach End Course Project
 - [x] Setup Handlebars `npm i express-handlebars`
 - [x] Setup Static Files
 - [x] Render Home Page
+- [x] Add Layout
+- [x] Render About Page
