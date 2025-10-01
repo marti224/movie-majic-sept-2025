@@ -12,3 +12,12 @@ SoftUni JS Bach End Course Project
 - [x] Render Home Page
 - [x] Add Layout
 - [x] Render About Page
+
+### Architecture
+- [x] Add Home Controller
+- [] Add movie data layer
+- [] Add movie service
+- [] Render movies on home page
+- [] Show no movies screen
+
+- [] Add Routes
