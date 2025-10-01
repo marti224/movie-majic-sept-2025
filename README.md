@@ -15,7 +15,7 @@ SoftUni JS Bach End Course Project
 
 ### Architecture
 - [x] Add Home Controller
-- [] Add movie data layer
+- [] Add movie data model
 - [] Add movie service
 - [] Render movies on home page
 - [] Show no movies screen
