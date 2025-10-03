@@ -13,11 +13,22 @@ SoftUni JS Bach End Course Project
 - [x] Add Layout
 - [x] Render About Page
 
-### Architecture
+### Architecture and dynamic rendering
 - [x] Add Home Controller
 - [x] Add movie data model
 - [x] Add movie service
-- [] Render movies on home page
-- [] Show no movies screen
+- [x] Render movies on home page
+- [x] Show no movies screen
 
+## Create Movie
+- [] Add Movie Controller
+- [] Show create movie page
 - [] Add Routes
+- [] Read Body Data
+- [] Create Movie
+  - [] Add action
+  - [] Add service
+  - [] Add mopdel method for creating movie
+
+
+- [] Add 404 page
