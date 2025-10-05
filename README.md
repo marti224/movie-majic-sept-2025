@@ -23,7 +23,7 @@ SoftUni JS Bach End Course Project
 ## Create Movie
 - [x] Add Movie Controller
 - [x] Show create movie page
-- [] Add Routes
+- [x] Add Routes
 - [] Read Body Data
 - [] Create Movie
   - [] Add action

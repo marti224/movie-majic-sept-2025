@@ -1,6 +1,6 @@
 import express from 'express'
 import handlebars from 'express-handlebars'
-import routes from '../routes';
+import routes from './routes.js';
 
 const app = express();
 
@@ -14,6 +14,7 @@ app.set('views', 'src/views');
 
 //Setup midlewares
 app.use(express.static('src/public'));
+app.use(express.urlencoded());
 
 //Routes
 app.use(routes);

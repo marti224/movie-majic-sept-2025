@@ -1,10 +1,10 @@
 import { Router } from "express";
-import movieScervice from "../services/movieScervice.js";
+import movieService from "../service/movieService.js";
 
 const homeController = Router();
 
 homeController.get('/', (req, res) => {
-  const movies = movieScervice.getAll();
+  const movies = movieService.getAll();
 
   console.log(movies);
 
