@@ -24,11 +24,12 @@ SoftUni JS Bach End Course Project
 - [x] Add Movie Controller
 - [x] Show create movie page
 - [x] Add Routes
-- [] Read Body Data
-- [] Create Movie
-  - [] Add action
-  - [] Add service
-  - [] Add mopdel method for creating movie
+- [x] Read Body Data
+- [x] Create Movie
+  - [x] Add action
+  - [x] Add service
+  - [x] Add model method for creating movie
+- [] Redirect after creation  
 
 
 - [] Add 404 page

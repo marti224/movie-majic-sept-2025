@@ -17,7 +17,7 @@ movieController.post('/create', (req, res) => {
   console.log(movie.title);
 
 
-res.end();
+res.redirect('/');
 });
 
 export default movieController;
