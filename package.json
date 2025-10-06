@@ -4,7 +4,7 @@
   "description": "SoftUni JS Bach End Course Project",
   "main": "index.js",
   "scripts": {
-    "start": "node scr/index.js",
+    "start": "node src/index.js",
     "dev": "node --watch src/index.js"
   },
   "repository": {
